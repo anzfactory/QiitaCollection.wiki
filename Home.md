@@ -1,4 +1,4 @@
-(ﾟ∀ﾟ)ｷﾀｺﾚ!! - QiitaCollection
+Qiitaこれくしょん〜きたこれ
 
 Qiitaの非公式クライアントアプリ  
 
