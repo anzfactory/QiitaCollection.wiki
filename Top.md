@@ -18,8 +18,10 @@ QittaにSign inしたり、検索結果を保存したり、投稿をローカ�
 
 ![設定メニュー｜スクリーンショット](img/top_menu.png)
 
+* Sign in：Qiitaへのサインイン (サインインしてる時は Sign out)  
 * Mute User：ミュート設定してるユーザーの管理  
 * Pins：pinしてる投稿の管理  
 * Query：保存してる検索の管理  
-* Sign in：Qiitaへのサインイン (サインインしてる時は Sign out)  
+* Review：アプリレビューのページへ  
+* Help：ヘルプ（このwiki）を開く
 * About App：このアプリについての説明
