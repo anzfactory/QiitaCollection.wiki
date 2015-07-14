@@ -11,4 +11,5 @@ Qiitaの非公式クライアントアプリ
 * [03.投稿詳細](https://github.com/anzfactory/QiitaCollection/wiki/Post)  
 * [04.ユーザー詳細](https://github.com/anzfactory/QiitaCollection/wiki/User)  
 * [05.コメント画面](https://github.com/anzfactory/QiitaCollection/wiki/Comment)  
-* [06.各種リスト](https://github.com/anzfactory/QiitaCollection/wiki/List)   
+* [06.各種リスト](https://github.com/anzfactory/QiitaCollection/wiki/List)
+* [07.カバー画像設定](https://github.com/anzfactory/QiitaCollection/wiki/Cover)  
