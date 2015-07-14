@@ -2,4 +2,4 @@
 
 めんどいので、動画で（笑）
 
-<iframe src="https://player.vimeo.com/video/133406505?color=ff0179" width="223" height="335" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+[![カバー画像設定画面説明](http://i.vimeocdn.com/video/526460205_240.jpg)](https://vimeo.com/133406505)
